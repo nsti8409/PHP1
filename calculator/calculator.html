@@ -1,0 +1,28 @@
+import operator
+
+# Dictionary mapping operator symbols to functions
+operations = {
+    '+': operator.add,
+    '-': operator.sub,
+    '*': operator.mul,
+    '/': operator.truediv
+}
+
+def calculator():
+    print("Available operations: +, -, *, /")
+    choice = input("Enter operator: ")
+
+    if choice not in operations:
+        print("Invalid operator!")
+        return
+
+    num1 = float(input("Enter first number: "))
+    num2 = float(input("Enter second number: "))
+
+    try:
+        result = operations[choice](num1, num2)
+        print(f"{num1} {choice} {num2} = {result}")
+    except ZeroDivisionError:
+        print("Error! Division by zero.")
+
+calculator()

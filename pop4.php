@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap   </title>
+    
+    <meta charset="viewport" content="width=device-width,initial-scale=1">
+    <link href=https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+<body>
+<!--Blue-->
+<div class="progress">
+<div class="progress-bar"style="width:10%"></div>
+</div><br>
+<!--Green-->
+<div class="progress">
+<div class="progress-bar bg-lightgreen"style="width:20%"></div>
+</div><br>
+<!--Turquoise-->
+<div class="progress">
+<div class="progress-bar bg-info"style="width:30%"></div>
+</div><br>
+<!--orange-->
+<div class="progress">
+<div class="progress-bar bg-warning"style="width:40%">40%</div>
+</div><br>
+<!--red-->
+<div class="progress">
+<div class="progress-bar bg-danger"style="width:50%">50%</div>
+</div><br>
+<!--light -->
+<div class="progress border">
+<div class="progress-bar bg-light"style="width:60%">60%</div>
+</div><br>
+<!--Grey-->
+<div class="progress">
+    <div class="progress-bar bg-secondary"style="width:70%"></div>
+</div><br>
+
+</body>
+</html>
